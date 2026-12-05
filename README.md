@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3271-hash-divided-string](https://github.com/Harshkumar-012/leetcode-track/tree/master/3271-hash-divided-string) |
 | [3360-stone-removal-game](https://github.com/Harshkumar-012/leetcode-track/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshkumar-012/leetcode-track/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshkumar-012/leetcode-track/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Harshkumar-012/leetcode-track/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3921-score-validator](https://github.com/Harshkumar-012/leetcode-track/tree/master/3921-score-validator) |
 ## String
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3271-hash-divided-string](https://github.com/Harshkumar-012/leetcode-track/tree/master/3271-hash-divided-string) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Harshkumar-012/leetcode-track/tree/main/3325-count-substrings-with-k-frequency-characters-i/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshkumar-012/leetcode-track/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshkumar-012/leetcode-track/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshkumar-012/leetcode-track/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3921-score-validator](https://github.com/Harshkumar-012/leetcode-track/tree/master/3921-score-validator) |
 ## Sliding Window
@@ -556,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/Harshkumar-012/leetcode-track/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3174-clear-digits](https://github.com/Harshkumar-012/leetcode-track/tree/main/3174-clear-digits/) | Easy |
 | [3523-make-array-non-decreasing](https://github.com/Harshkumar-012/leetcode-track/tree/main/3523-make-array-non-decreasing/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshkumar-012/leetcode-track/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3638-maximum-balanced-shipments](https://github.com/Harshkumar-012/leetcode-track/tree/master/3638-maximum-balanced-shipments) |
 ## Graph Theory
 | Problem Name | Difficulty |
