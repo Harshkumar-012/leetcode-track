@@ -13,10 +13,12 @@ class Solution {
             long check1 = left/(i+1);
             total-=nums[i];
             long check2 = 0;
-            if(i!=n-1)
-            check2 = total/(n-i-1);
-            else
-            check2 = 0;
+            if(i!=n-1){
+                check2 = total/(n-i-1);
+            }
+            else{
+                check2 = 0;
+            }
             if(count>Math.abs(check1-check2)){
                 count = Math.abs(check1-check2);
                 ans = i;
