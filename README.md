@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Harshkumar-012/leetcode-track/tree/main/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | Hard |
 | [1550-three-consecutive-odds](https://github.com/Harshkumar-012/leetcode-track/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Harshkumar-012/leetcode-track/tree/master/1572-matrix-diagonal-sum) |
+| [1664-ways-to-make-a-fair-array](https://github.com/Harshkumar-012/leetcode-track/tree/master/1664-ways-to-make-a-fair-array) |
 | [1672-richest-customer-wealth](https://github.com/Harshkumar-012/leetcode-track/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/Harshkumar-012/leetcode-track/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1701-average-waiting-time](https://github.com/Harshkumar-012/leetcode-track/tree/main/1701-average-waiting-time/) | Medium |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshkumar-012/leetcode-track/tree/master/1248-count-number-of-nice-subarrays) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Harshkumar-012/leetcode-track/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Harshkumar-012/leetcode-track/tree/main/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium |
+| [1664-ways-to-make-a-fair-array](https://github.com/Harshkumar-012/leetcode-track/tree/master/1664-ways-to-make-a-fair-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Harshkumar-012/leetcode-track/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Harshkumar-012/leetcode-track/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/Harshkumar-012/leetcode-track/tree/main/2270-number-of-ways-to-split-array/) | Medium |
