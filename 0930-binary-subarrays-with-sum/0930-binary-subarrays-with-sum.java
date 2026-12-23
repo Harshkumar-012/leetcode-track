@@ -9,6 +9,9 @@ class Solution {
                 if(sum==goal){
                     ans++;
                 }
+                else if(sum>goal){
+                    break;
+                }
             }
         }
         return ans;
