@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Harshkumar-012/leetcode-track/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Harshkumar-012/leetcode-track/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0504-base-7](https://github.com/Harshkumar-012/leetcode-track/tree/main/0504-base-7/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Harshkumar-012/leetcode-track/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/Harshkumar-012/leetcode-track/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Harshkumar-012/leetcode-track/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Harshkumar-012/leetcode-track/tree/main/0877-stone-game/) | Medium |
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Harshkumar-012/leetcode-track/tree/main/0136-single-number/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/Harshkumar-012/leetcode-track/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Harshkumar-012/leetcode-track/tree/master/0672-bulb-switcher-ii) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/Harshkumar-012/leetcode-track/tree/main/1016-binary-string-with-substrings-representing-1-to-n/) | Medium |
 | [1310-xor-queries-of-a-subarray](https://github.com/Harshkumar-012/leetcode-track/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Harshkumar-012/leetcode-track/tree/main/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium |
@@ -700,10 +702,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harshkumar-012/leetcode-track/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Harshkumar-012/leetcode-track/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harshkumar-012/leetcode-track/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Harshkumar-012/leetcode-track/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
