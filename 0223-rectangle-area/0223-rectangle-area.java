@@ -4,10 +4,6 @@ class Solution {
         int second = (bx2-bx1)*(by2-by1);
         int height = Math.max(0,Math.min(ay2,by2)-Math.max(ay1,by1));
         int width = Math.max(0,Math.min(ax2,bx2)-Math.max(ax1,bx1));
-        System.out.println(first);
-        System.out.println(second);
-        System.out.println(height);
-        System.out.println(width);
         return first+second-(height*width);
     }
 }
