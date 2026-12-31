@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Harshkumar-012/leetcode-track/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/Harshkumar-012/leetcode-track/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/Harshkumar-012/leetcode-track/tree/main/0202-happy-number/) | Easy |
+| [0223-rectangle-area](https://github.com/Harshkumar-012/leetcode-track/tree/main/0223-rectangle-area/) | Medium |
 | [0263-ugly-number](https://github.com/Harshkumar-012/leetcode-track/tree/main/0263-ugly-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/Harshkumar-012/leetcode-track/tree/master/0319-bulb-switcher) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Harshkumar-012/leetcode-track/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
@@ -656,6 +657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0223-rectangle-area](https://github.com/Harshkumar-012/leetcode-track/tree/main/0223-rectangle-area/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Harshkumar-012/leetcode-track/tree/main/0836-rectangle-overlap/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
