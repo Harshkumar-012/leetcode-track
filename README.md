@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Harshkumar-012/leetcode-track/tree/main/0035-search-insert-position/) | Easy |
 | [0162-find-peak-element](https://github.com/Harshkumar-012/leetcode-track/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshkumar-012/leetcode-track/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/Harshkumar-012/leetcode-track/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Harshkumar-012/leetcode-track/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harshkumar-012/leetcode-track/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Harshkumar-012/leetcode-track/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -732,4 +733,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Harshkumar-012/leetcode-track/tree/master/1267-count-servers-that-communicate) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Harshkumar-012/leetcode-track/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
